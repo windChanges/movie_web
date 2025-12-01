@@ -1,0 +1,28 @@
+==== Buổi 8 ====
+react router dom
+
+
+======= Buổi 9 ========
+Hooks: 
++ useState, 
++ useEffect: 
+    - chạy 1 lần duy nhất nếu đối số thứ 2 là array rỗng (dependencies)
+    - chạy lại mỗi lần => nếu đối số thứ 2 là array khác rỗng
+    - destroy => return function
++ useMemo: cache giá trị
++useCallback: cache function
+custom hooks
+
+=========== buổi 10 ==========
+fetch data: axios
+
+============== Buoi 11 ============
+refactor services
+Guard
+authentication
+
+==============Buoi 12 ===============
+add User
+alias
+lazy routing (splitting)
+deployment
